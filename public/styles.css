@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1f2337, #0d101c 60%);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+canvas {
+  border: 3px solid #ffffff22;
+  background: linear-gradient(#1c1f2b, #090b11 65%, #2d2037 65%, #27182c);
+  border-radius: 16px;
+  max-width: 95vw;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 12, 22, 0.92);
+  z-index: 10;
+}
+
+.card {
+  background: #161a2b;
+  padding: 32px;
+  border-radius: 16px;
+  width: min(420px, 90vw);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+.card h1 {
+  margin-top: 0;
+  font-size: 2.2rem;
+}
+
+.card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.card label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: #cdd5ff;
+}
+
+.card input[type='text'],
+.card input[type='color'] {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #0f1322;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.card button {
+  padding: 12px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(120deg, #ff4757, #ffa502);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+
+.card .hint {
+  color: #9ea7cf;
+  font-size: 0.9rem;
+}
+
+.hud {
+  margin-top: 16px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hud .player-card {
+  background: #111427;
+  padding: 8px 16px;
+  border-radius: 999px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border: 2px solid #ffffff33;
+}
+
+.hud .player-card .swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.hud .player-card .name {
+  font-weight: 600;
+}
+
+.hud .player-card .stats {
+  font-size: 0.9rem;
+  color: #ffdf8e;
+}
+
+.log {
+  margin-top: 16px;
+  background: #080a12cc;
+  padding: 12px 16px;
+  border-radius: 8px;
+  width: min(480px, 90vw);
+  height: 120px;
+  overflow-y: auto;
+  font-size: 0.9rem;
+  color: #b8c1ff;
+}
+
+.log p {
+  margin: 4px 0;
+}
+
+.hidden {
+  display: none !important;
+}

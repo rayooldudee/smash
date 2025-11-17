@@ -1,0 +1,17 @@
+{
+  "name": "smash",
+  "version": "1.0.0",
+  "description": "A lightweight browser-based multiplayer brawler inspired by Super Smash Bros.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "game",
+    "multiplayer",
+    "smash"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
