@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Friend Smash Arena</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="overlay" id="join-screen">
+      <div class="card">
+        <h1>Friend Smash Arena</h1>
+        <p>Host the server anywhere (LAN or cloud) and share the URL for instant brawls.</p>
+        <form id="join-form">
+          <label>
+            Display name
+            <input type="text" id="name" maxlength="20" placeholder="Your name" required />
+          </label>
+          <label>
+            Color
+            <input type="color" id="color" value="#ff4757" />
+          </label>
+          <button type="submit">Join the arena</button>
+        </form>
+        <p class="hint">Controls: WASD or Arrow Keys to move (W/Up to jump) • Space / J to attack</p>
+      </div>
+    </div>
+
+    <canvas id="game" width="1200" height="700"></canvas>
+
+    <div class="hud" id="hud"></div>
+    <div class="log" id="log"></div>
+
+    <script src="client.js" type="module"></script>
+  </body>
+</html>
